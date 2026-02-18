@@ -1,0 +1,4 @@
+project_id = "nmujyicmkxstxiemofeq"
+
+[functions.classify-product]
+verify_jwt = false
